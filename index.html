@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    background:blue;
+    padding:10px;
+}
+nav a{
+    color:white;
+    margin:5px;
+    text-decoration:none;
+}
+
+footer{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    background:purple;
+    color:white;
+    padding:10px;
+}
+
+
+@media(max-width:600px){
+    nav{
+        flex-direction:column;
+    }
+    footer{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div>Business</div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<footer>
+    <div>Address: City</div>
+    <div>Phone: 7808900362</div>
+    <div>Social: FB | IG</div>
+</footer>
+
+</body>
+</html>
